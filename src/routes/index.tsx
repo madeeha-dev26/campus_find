@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
 
 function Home() {
   const { items } = useItems();
-  const recentItems = items.slice(0, 3);
+  const recentItems = items.slice(0, 3);     
 
   return (
     <>
